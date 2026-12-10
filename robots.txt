@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /setup/
+# After choosing your domain, run setup/configure-domain.cjs to create the sitemap.
